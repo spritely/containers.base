@@ -42,8 +42,6 @@ UV_VERSION="${UV_VERSION:-0.13.9}"
 YQ_VERSION="${YQ_VERSION:-4.54.3}"
 
 # Developer experience tools.
-# libatomic1 provides libatomic.so.1, which the prebuilt Node binaries link against
-# from v26 onward; without it every node invocation exits 127.
 apt-get update && apt-get install -y \
     bubblewrap libatomic1 openssh-client socat sudo \
     curl bat bats fd-find fzf jq ripgrep tree wget \
