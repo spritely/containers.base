@@ -19,7 +19,7 @@ CODEX_VERSION="${CODEX_VERSION:-0.170.0}"
 
 # Node.js releases: https://nodejs.org/en/about/previous-releases
 # renovate: datasource=node-version depName=node
-NODE_VERSION="${NODE_VERSION:-24.22.3}"
+NODE_VERSION="${NODE_VERSION:-26.13.1}"
 
 # pnpm releases: https://github.com/pnpm/pnpm/releases
 # renovate: datasource=npm depName=pnpm
@@ -41,9 +41,9 @@ UV_VERSION="${UV_VERSION:-0.13.9}"
 # renovate: datasource=github-releases depName=mikefarah/yq extractVersion=^v(?<version>.*)$
 YQ_VERSION="${YQ_VERSION:-4.54.3}"
 
-# Developer experience tools
+# Developer experience tools.
 apt-get update && apt-get install -y \
-    bubblewrap openssh-client socat sudo \
+    bubblewrap libatomic1 openssh-client socat sudo \
     curl bat bats fd-find fzf jq ripgrep tree wget \
     gh git git-delta \
     hunspell hunspell-en-us \
