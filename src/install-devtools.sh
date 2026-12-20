@@ -27,7 +27,7 @@ PNPM_VERSION="${PNPM_VERSION:-12.30.0}"
 
 # Python (used by copier; also the interpreter uv provisions on non-Python images)
 # renovate: datasource=docker depName=python versioning=docker
-PYTHON_VERSION="${PYTHON_VERSION:-3.14.6}"
+PYTHON_VERSION="${PYTHON_VERSION:-3.15.1}"
 
 # Renovate releases: https://github.com/renovatebot/renovate/releases
 # renovate: datasource=npm depName=renovate
