@@ -35,7 +35,7 @@ RENOVATE_VERSION="${RENOVATE_VERSION:-45.6.3}"
 
 # uv releases: https://github.com/astral-sh/uv/releases
 # renovate: datasource=github-releases depName=astral-sh/uv extractVersion=^(?<version>.*)$
-UV_VERSION="${UV_VERSION:-0.13.9}"
+UV_VERSION="${UV_VERSION:-0.13.13}"
 
 # yq releases: https://github.com/mikefarah/yq/releases
 # renovate: datasource=github-releases depName=mikefarah/yq extractVersion=^v(?<version>.*)$
