@@ -23,7 +23,7 @@ NODE_VERSION="${NODE_VERSION:-26.14.0}"
 
 # pnpm releases: https://github.com/pnpm/pnpm/releases
 # renovate: datasource=npm depName=pnpm
-PNPM_VERSION="${PNPM_VERSION:-12.30.0}"
+PNPM_VERSION="${PNPM_VERSION:-12.30.1}"
 
 # Python (used by copier; also the interpreter uv provisions on non-Python images)
 # renovate: datasource=docker depName=python versioning=docker
