@@ -31,7 +31,7 @@ PYTHON_VERSION="${PYTHON_VERSION:-3.15.2}"
 
 # Renovate releases: https://github.com/renovatebot/renovate/releases
 # renovate: datasource=npm depName=renovate
-RENOVATE_VERSION="${RENOVATE_VERSION:-45.39.1}"
+RENOVATE_VERSION="${RENOVATE_VERSION:-45.49.3}"
 
 # uv releases: https://github.com/astral-sh/uv/releases
 # renovate: datasource=github-releases depName=astral-sh/uv extractVersion=^(?<version>.*)$
